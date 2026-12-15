@@ -1,5 +1,9 @@
 # THE TWIN LEDGER — 12 plates, 96 differences, 3 modes, 1 lying picture
 
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/lumuti118/makefun-twin-ledger/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/lumuti118/makefun-twin-ledger/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+
 Vesper & Vale print every picture twice. One of the twins always lies.
 You are the shop's spotter: compare the two plates side by side, click
 every difference, and write it into the Twin Ledger before the ink dries.
